@@ -21,5 +21,4 @@ public abstract class Parrot {
         return Math.min(24.0, voltage * getBaseSpeed());
     }
 
-    protected double getLoadFactor() { return 9.0; }
 }

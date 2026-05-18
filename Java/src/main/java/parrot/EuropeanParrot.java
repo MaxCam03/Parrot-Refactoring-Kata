@@ -8,7 +8,7 @@ public class EuropeanParrot extends Parrot {
 
     @Override
     public double getSpeed() {
-        return getaseSpeed();
+        return getBaseSpeed();
     }
 
     @Override
